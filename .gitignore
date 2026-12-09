@@ -1,0 +1,33 @@
+# --- AI assistant / context files: never published ---
+CLAUDE.md
+CLAUDE.local.md
+**/CLAUDE.md
+.claude/
+.mcp.json
+
+# Lab notes stay local unless explicitly chosen for publishing
+notes/
+
+# --- Secrets (fake only, but never commit them anyway) ---
+.env
+.env.*
+*.pem
+*.key
+
+# --- Packet captures: may contain local IPs, hostnames, tokens ---
+*.pcap
+*.pcapng
+captures/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+.idea/
